@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 16" width="1200" height="16">
+  <style>
+    @keyframes glide {
+      0% { transform: translateX(-160px); }
+      100% { transform: translateX(1200px); }
+    }
+    .glider { animation: glide 4.5s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+  </style>
+  <line x1="0" y1="8" x2="1200" y2="8" stroke="#262626" stroke-width="1" />
+  <rect x="0" y="6.5" width="140" height="3" fill="#0047FF" class="glider" />
+</svg>
