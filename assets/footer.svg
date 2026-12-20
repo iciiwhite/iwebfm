@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210">
+  <style>
+    .bg { fill: #050505; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .grotesk { font-family: 'Space Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace; }
+    .big { font-size: 94px; font-weight: 800; letter-spacing: -4px; fill: none; stroke: #242424; stroke-width: 1.5; }
+    .cta { font-size: 18px; font-weight: 700; letter-spacing: 0.6px; fill: #FFFFFF; }
+    .meta { font-size: 11px; font-weight: 500; letter-spacing: 2px; fill: #737373; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1.1s step-end infinite; }
+  </style>
+
+  <rect width="1200" height="210" class="bg" />
+
+  <text x="38" y="106" class="grotesk big">iWebFM / SINGLE PHP</text>
+
+  <line x1="40" y1="130" x2="1160" y2="130" stroke="#222222" stroke-width="1" />
+
+  <rect x="40" y="154" width="12" height="16" fill="#0047FF" class="cursor" />
+  <text x="64" y="168" class="grotesk cta">DROP IT. UNLOCK IT. MANAGE EVERYTHING.</text>
+
+  <text x="1160" y="168" text-anchor="end" class="mono meta">GITHUB.COM / ICIIWHITE / IWEBFM</text>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="208.5" class="border" />
+</svg>
