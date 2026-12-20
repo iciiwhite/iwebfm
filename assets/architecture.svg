@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <style>
+    .bg { fill: #050505; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .card { fill: #0A0A0A; stroke: #262626; stroke-width: 1; }
+    .grotesk { font-family: 'Space Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace; }
+    .hdr { font-size: 11px; font-weight: 600; letter-spacing: 2px; fill: #737373; }
+    .num { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #0047FF; }
+    .stage { font-size: 22px; font-weight: 700; letter-spacing: -0.6px; fill: #FFFFFF; }
+    .file { font-size: 12px; font-weight: 500; fill: #D4D4D4; }
+    .desc { font-size: 11px; fill: #737373; }
+    @keyframes flowDash {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { r: 4; opacity: 1; }
+      50% { r: 6; opacity: 0.45; }
+    }
+    @keyframes travel {
+      0% { transform: translateX(0px); opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { transform: translateX(1040px); opacity: 0; }
+    }
+    .rail-flow { stroke-dasharray: 8 8; animation: flowDash 0.9s linear infinite; }
+    .n1 { animation: nodePulse 2.4s ease-in-out 0.0s infinite; }
+    .n2 { animation: nodePulse 2.4s ease-in-out 0.6s infinite; }
+    .n3 { animation: nodePulse 2.4s ease-in-out 1.2s infinite; }
+    .n4 { animation: nodePulse 2.4s ease-in-out 1.8s infinite; }
+    .packet { animation: travel 4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+  </style>
+
+  <rect width="1200" height="320" class="bg" />
+
+  <text x="40" y="42" class="mono hdr">FIG. 01 — REQUEST LIFECYCLE</text>
+  <text x="1160" y="42" text-anchor="end" class="mono hdr">SINGLE-FILE ARCHITECTURE</text>
+  <line x1="40" y1="60" x2="1160" y2="60" stroke="#222222" stroke-width="1" />
+
+  <line x1="80" y1="186" x2="1120" y2="186" stroke="#262626" stroke-width="2" />
+  <line x1="80" y1="186" x2="1120" y2="186" stroke="#0047FF" stroke-width="2" class="rail-flow" />
+  <rect x="74" y="182" width="18" height="8" fill="#0047FF" class="packet" />
+
+  <g transform="translate(40, 96)">
+    <rect width="248" height="180" class="card" />
+    <rect x="0" y="0" width="248" height="3" fill="#FFFFFF" />
+    <text x="22" y="34" class="mono num">STAGE 01</text>
+    <circle cx="222" cy="30" r="4" fill="#0047FF" class="n1" />
+    <text x="22" y="72" class="grotesk stage">Deploy</text>
+    <line x1="22" y1="90" x2="226" y2="90" stroke="#222222" stroke-width="1" />
+    <text x="22" y="118" class="mono file">iWeb_File_Manager.php</text>
+    <text x="22" y="140" class="mono file">.htaccess auto-init</text>
+    <text x="22" y="164" class="mono desc">Drop onto any PHP host</text>
+  </g>
+
+  <g transform="translate(330, 96)">
+    <rect width="248" height="180" class="card" />
+    <rect x="0" y="0" width="248" height="3" fill="#0047FF" />
+    <text x="22" y="34" class="mono num">STAGE 02</text>
+    <circle cx="222" cy="30" r="4" fill="#0047FF" class="n2" />
+    <text x="22" y="72" class="grotesk stage">Unlock</text>
+    <line x1="22" y1="90" x2="226" y2="90" stroke="#222222" stroke-width="1" />
+    <text x="22" y="118" class="mono file">3x3 Pattern Grid</text>
+    <text x="22" y="140" class="mono file">Argon2id Verify</text>
+    <text x="22" y="164" class="mono desc">Session ID regenerated</text>
+  </g>
+
+  <g transform="translate(620, 96)">
+    <rect width="248" height="180" class="card" />
+    <rect x="0" y="0" width="248" height="3" fill="#FFFFFF" />
+    <text x="22" y="34" class="mono num">STAGE 03</text>
+    <circle cx="222" cy="30" r="4" fill="#0047FF" class="n3" />
+    <text x="22" y="72" class="grotesk stage">Manage</text>
+    <line x1="22" y1="90" x2="226" y2="90" stroke="#222222" stroke-width="1" />
+    <text x="22" y="118" class="mono file">CRUD / Search / Bulk</text>
+    <text x="22" y="140" class="mono file">Storage Quota UI</text>
+    <text x="22" y="164" class="mono desc">Pretty URLs &amp; filters</text>
+  </g>
+
+  <g transform="translate(910, 96)">
+    <rect width="250" height="180" class="card" />
+    <rect x="0" y="0" width="250" height="3" fill="#0047FF" />
+    <text x="22" y="34" class="mono num">STAGE 04</text>
+    <circle cx="224" cy="30" r="4" fill="#0047FF" class="n4" />
+    <text x="22" y="72" class="grotesk stage">Inspect &amp; Edit</text>
+    <line x1="22" y1="90" x2="228" y2="90" stroke="#222222" stroke-width="1" />
+    <text x="22" y="118" class="mono file">Code / Hex / Table</text>
+    <text x="22" y="140" class="mono file">Media / Zip / PDF</text>
+    <text x="22" y="164" class="mono desc">Zero external build tools</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" class="border" />
+</svg>
