@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <style>
+    .bg { fill: #050505; }
+    .grid { stroke: #141414; stroke-width: 1; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .grotesk { font-family: 'Space Grotesk', 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace; }
+    .title { font-size: 148px; font-weight: 800; letter-spacing: -6px; fill: #FFFFFF; }
+    .subtitle { font-size: 21px; font-weight: 400; letter-spacing: -0.2px; fill: #D4D4D4; }
+    .meta { font-size: 11px; font-weight: 500; letter-spacing: 2px; fill: #737373; }
+    .meta-light { font-size: 11px; font-weight: 600; letter-spacing: 2px; fill: #FFFFFF; }
+    .accent { fill: #0047FF; }
+    .accent-stroke { stroke: #0047FF; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(0.82); }
+    }
+    @keyframes scanLine {
+      0% { transform: translateX(-240px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1220px); opacity: 0; }
+    }
+    @keyframes drawPattern {
+      0% { stroke-dashoffset: 420; opacity: 0.2; }
+      25% { opacity: 1; }
+      65% { stroke-dashoffset: 0; opacity: 1; }
+      85% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0.15; }
+    }
+    @keyframes nodeLight {
+      0%, 15% { fill: #2A2A2A; stroke: #404040; }
+      35%, 80% { fill: #0047FF; stroke: #FFFFFF; }
+      100% { fill: #2A2A2A; stroke: #404040; }
+    }
+    @keyframes riseIn {
+      0% { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideRule {
+      0% { stroke-dashoffset: 1120; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .pulse-dot { transform-origin: 50px 44px; animation: pulseDot 2.2s ease-in-out infinite; }
+    .scan-beam { animation: scanLine 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .rise-1 { animation: riseIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .rise-2 { animation: riseIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.14s both; }
+    .draw-line { stroke-dasharray: 1120; animation: slideRule 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .pat-line { stroke-dasharray: 420; animation: drawPattern 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .pn1 { animation: nodeLight 4.2s ease-in-out 0.0s infinite; }
+    .pn2 { animation: nodeLight 4.2s ease-in-out 0.25s infinite; }
+    .pn3 { animation: nodeLight 4.2s ease-in-out 0.5s infinite; }
+    .pn4 { animation: nodeLight 4.2s ease-in-out 0.75s infinite; }
+    .pn5 { animation: nodeLight 4.2s ease-in-out 1.0s infinite; }
+  </style>
+
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="1200" height="460" />
+    </clipPath>
+    <linearGradient id="beam-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0047FF" stop-opacity="0" />
+      <stop offset="60%" stop-color="#0047FF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0047FF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <rect width="1200" height="460" class="bg" />
+
+    <line x1="200" y1="0" x2="200" y2="460" class="grid" />
+    <line x1="400" y1="0" x2="400" y2="460" class="grid" />
+    <line x1="600" y1="0" x2="600" y2="460" class="grid" />
+    <line x1="800" y1="0" x2="800" y2="460" class="grid" />
+    <line x1="1000" y1="0" x2="1000" y2="460" class="grid" />
+
+    <circle cx="50" cy="44" r="4.5" class="accent pulse-dot" />
+    <text x="66" y="48" class="mono meta-light">SYS / IWEBFM</text>
+    <text x="220" y="48" class="mono meta">SINGLE-FILE PHP FILE MANAGER</text>
+    <text x="620" y="48" class="mono meta">AUTH: ARGON2ID PATTERN</text>
+    <text x="1156" y="48" text-anchor="end" class="mono meta-light">ICIIWHITE / V1.0</text>
+
+    <line x1="40" y1="76" x2="1160" y2="76" stroke="#222222" stroke-width="1" />
+    <rect x="0" y="75" width="220" height="2" fill="url(#beam-grad)" class="scan-beam" />
+
+    <g class="rise-1">
+      <text x="38" y="250" class="grotesk title">iWeb<tspan fill="#0047FF">FM.</tspan></text>
+    </g>
+
+    <g transform="translate(960, 112)">
+      <rect x="0" y="0" width="200" height="164" fill="#0A0A0A" stroke="#222222" stroke-width="1" />
+      <text x="14" y="22" class="mono" font-size="9" letter-spacing="1.8" fill="#737373">GESTURE LOCK</text>
+      <circle cx="182" cy="18" r="3" fill="#0047FF" />
+      <polyline points="54,54 100,54 146,54 100,100 100,140" fill="none" stroke="#0047FF" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter" class="pat-line" />
+      <circle cx="54" cy="54" r="6" fill="#2A2A2A" stroke="#404040" stroke-width="1.5" class="pn1" />
+      <circle cx="100" cy="54" r="6" fill="#2A2A2A" stroke="#404040" stroke-width="1.5" class="pn2" />
+      <circle cx="146" cy="54" r="6" fill="#2A2A2A" stroke="#404040" stroke-width="1.5" class="pn3" />
+      <circle cx="54" cy="100" r="5" fill="#262626" />
+      <circle cx="100" cy="100" r="6" fill="#2A2A2A" stroke="#404040" stroke-width="1.5" class="pn4" />
+      <circle cx="146" cy="100" r="5" fill="#262626" />
+      <circle cx="54" cy="140" r="5" fill="#262626" />
+      <circle cx="100" cy="140" r="6" fill="#2A2A2A" stroke="#404040" stroke-width="1.5" class="pn5" />
+      <circle cx="146" cy="140" r="5" fill="#262626" />
+    </g>
+
+    <line x1="40" y1="296" x2="1160" y2="296" class="accent-stroke draw-line" stroke-width="2" />
+
+    <g class="rise-2">
+      <text x="42" y="344" class="grotesk subtitle">Self-hosted web file manager packed into a single PHP file.</text>
+      <text x="42" y="370" class="mono meta">PATTERN UNLOCK  /  CODE &amp; HEX EDITORS  /  ARCHIVE BROWSER  /  ZERO DEPENDENCIES</text>
+    </g>
+
+    <text x="1156" y="356" text-anchor="end" class="mono" font-size="11" letter-spacing="1.6" fill="#0047FF">PHP &gt;= 7.4</text>
+
+    <line x1="40" y1="404" x2="1160" y2="404" stroke="#222222" stroke-width="1" />
+    <text x="42" y="434" class="mono meta-light">01</text>
+    <text x="66" y="434" class="mono meta">OVERVIEW</text>
+    <text x="220" y="434" class="mono meta-light">02</text>
+    <text x="244" y="434" class="mono meta">CAPABILITIES</text>
+    <text x="440" y="434" class="mono meta-light">03</text>
+    <text x="464" y="434" class="mono meta">EDITORS</text>
+    <text x="620" y="434" class="mono meta-light">04</text>
+    <text x="644" y="434" class="mono meta">DEPLOY</text>
+    <text x="1156" y="434" text-anchor="end" class="mono meta">FIG. 00 — PRIMARY SPEC</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="458.5" class="border" />
+  </g>
+</svg>
