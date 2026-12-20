@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54">
+  <style>
+    .band { fill: #0047FF; }
+    .ticker {
+      font-family: 'Space Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      fill: #FFFFFF;
+    }
+    @keyframes scrollLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1440px); }
+    }
+    .track { animation: scrollLeft 19s linear infinite; }
+  </style>
+  <rect width="1200" height="54" class="band" />
+  <g class="track">
+    <text x="0" y="33" textLength="1400" lengthAdjust="spacing" class="ticker">SINGLE FILE PHP  /  ARGON2ID PATTERN  /  CODE &amp; HEX EDITORS  /  ARCHIVE BROWSER  /  TABLE EDITOR  /  MEDIA PLAYERS  /</text>
+    <text x="1440" y="33" textLength="1400" lengthAdjust="spacing" class="ticker">SINGLE FILE PHP  /  ARGON2ID PATTERN  /  CODE &amp; HEX EDITORS  /  ARCHIVE BROWSER  /  TABLE EDITOR  /  MEDIA PLAYERS  /</text>
+  </g>
+</svg>
